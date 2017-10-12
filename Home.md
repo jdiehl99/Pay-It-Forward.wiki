@@ -41,3 +41,7 @@ Bill - Version 2.0
 * Add geolocation for user to locate closest charity
 * Have option to send thank you gift card (Starbucks, etc) to donor from user once loan is completed
 * Additional authentication methods through Google and Twitter
+* Have loan history for users to see all loans they have accepted
+* Have charity history of all hours worked
+* Offer ability to update profile information
+
