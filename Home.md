@@ -9,6 +9,7 @@ Jodi - Project introduction
 Mario - Layout
 * Mobile responsiveness
 * Look and design
+* Special items used (modal for user in dashboard)
 * Any challenges and/or achievements during the process
 
 Joey - Templates
