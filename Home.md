@@ -13,10 +13,15 @@ Mario - Layout
 * Any challenges and/or achievements during the process
 
 Joey - Templates
-* EJS - process to learn style
-* Converting HTML to templates
-* Working with backend
-* Any challenges and/or achievements during the process
+*	EJS and EJS Layouts - process to learn style
+*	Allows Logic in templates
+*	Converting HTML to templates
+*	Layout.ejs
+*	Working with backend
+*	Required immense communication between the two teams
+*	Any challenges and/or achievements during the process
+*	Biggest challenge was understanding the documentation.
+
 
 Bill - ORM / Controllers
 * Creating the routes
