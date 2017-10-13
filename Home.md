@@ -27,10 +27,8 @@ Bill - ORM / Controllers
 Jason - Demo
 * Show signup form with donor/user toggle
 * Explain login through Facebook will direct person to dashboard (either user or donor)
-* Hard code URL to show user dashboard
-  * https://aqueous-fjord-24224.herokuapp.com/user/dashboard/10
-* Hard code URL to show donor dashboard
-  * https://aqueous-fjord-24224.herokuapp.com/donor/dashboard/2
+* Show user dashbaord
+* Show donor dashboard
 * Click on user photo to show user profile where donor can support that person
 
 Bill - Version 2.0
