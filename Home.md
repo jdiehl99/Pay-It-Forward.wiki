@@ -27,7 +27,7 @@ Bill - ORM / Controllers
 Jason - Demo
 * Show signup form with donor/user toggle
 * Explain login through Facebook will direct person to dashboard (either user or donor)
-* Show user dashbaord
+* Show user dashboard
 * Show donor dashboard
 * Click on user photo to show user profile where donor can support that person
 
